@@ -1,0 +1,49 @@
+---
+title: "JPL Scout 3100 Setup"
+description: "Set up your Scout 3100 wireless PTT to work with CRC or SimSuite"
+icon: walkie-talkie
+---
+
+<Info>
+  The following steps are extracted from the [JPL Scout 3100 User Manual](https://www.jpltele.com/wp-content/uploads/2026/10/JPL-Scout-3100-User-Manual-1.3-v2.pdf). For pairing the handheld trigger and other general use information, refer to that document.
+</Info>
+
+## Setup
+
+Out of the box, the Scout 3100 identifies itself to your computer as a gamepad. CRC and SimSuite need it to appear as a joystick device instead. Follow these steps to configure the device properly.
+
+<Steps>
+  <Step title="Unplug the base station">
+    Disconnect all USB cables from the back of the base station.
+
+    <Frame>
+      <img src="/images/scout-3100/base-rear.png" alt="Back of the Scout 3100 base station showing the USB-1 power and USB-2 data ports" />
+    </Frame>
+  </Step>
+  <Step title="Set DIP switch 1 to OFF">
+    Turn the base station over and find the DIP switch panel on the underside. With a small screwdriver or similar device, move **Switch 1** to **OFF (Down)**.
+
+    Leave switches 2, 3 and 4 where they are.
+
+    <Frame>
+      <img src="/images/scout-3100/dip-switch.png" alt="Underside of the base station showing the location of the DIP switch and the ON (up) and OFF (down) positions" />
+    </Frame>
+  </Step>
+  <Step title="Hold MODE while powering on">
+    Press and hold the **MODE** button on the front of the base station. While holding the button pressed, plug in the power cable (USB-1, or USB-2 if you're powering the device directly from your computer).
+
+    <Frame>
+      <img src="/images/scout-3100/base-front.png" alt="Front of the base station showing the MODE button and the headset light" />
+    </Frame>
+  </Step>
+  <Step title="Release MODE when the Handheld Pairing Indicator flashes">
+    Release the **MODE** button as soon as the Handheld Pairing Indicator light flashes rapidly. The Scout 3100 is now in joystick mode.
+  </Step>
+  <Step title="Set your PTT in software">
+    Connect the base station to your computer, launch your controlling software, and bind the trigger button on the handheld unit to PTT. Refer to your software's instructions for specific steps.
+  </Step>
+</Steps>
+
+## If something isn't working
+
+View our [Troubleshooting](/troubleshooting) tips, or [contact support](/support).
