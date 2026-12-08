@@ -60,6 +60,20 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Trackball",
+        "icon": "computer-mouse",
+        "groups": [
+          {
+            "group": "Trackball",
+            "icon": "computer-mouse",
+            "pages": [
+              "trackball/quickstart",
+              "trackball/sensitivity"
+            ]
+          }
+        ]
       }
     ]
   },

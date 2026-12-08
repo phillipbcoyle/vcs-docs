@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Diagnose issues with any Virtual Controller Supply keyboard."
+description: "Diagnose issues with Virtual Controller Supply products."
 icon: gear-complex-code
 ---
 
@@ -9,6 +9,10 @@ icon: gear-complex-code
 </Note>
 
 This guide helps you quickly identify the source of an issue with your keyboard. It applies to every Virtual Controller Supply keyboard, including the STARS Keyboard, ERAM Keyboard, and KSD.
+
+<Note>
+  **Using a Trackball?** Skip to [Trackball issues](#trackball-issues).
+</Note>
 
 In most cases, problems are caused by simple setup or software issues rather than hardware. The steps below start with quick checks before moving into more detailed testing.
 
@@ -44,10 +48,10 @@ If the issue persists, continue to [Step 2](#step-2-test-standard-keyboard-keys)
 
 ## Step 2: Test standard keyboard keys
 
-The STARS Keyboard and ERAM Keyboard are composite USB devices. Some keys act like a standard keyboard, and others act like a joystick-style input. Your product's key map shows which keys are which:
+The STARS Keyboard and ERAM Keyboard are composite USB devices. Some keys act like a standard keyboard, and others act like a joystick-style input. Your product's keymap shows which keys are which:
 
-- [STARS Keyboard key map](/stars/keymap)
-- [ERAM Keyboard key map](/eram/keymap)
+- [STARS Keyboard keymap](/stars/keymap)
+- [ERAM Keyboard keymap](/eram/keymap)
 
 This step confirms that your computer recognizes the standard keyboard keys properly.
 
@@ -193,4 +197,26 @@ If the standard keyboard keys do not work in Step 2, your computer is not recogn
 
 <Danger>
   If the device does **not** appear in the list, this may indicate a connection or hardware issue. [Reach out for support](/support).
+</Danger>
+
+## Trackball issues
+
+The Trackball works like a standard USB mouse and doesn't rely on CRC, so these checks apply in any application.
+
+### Test
+
+1. Unplug the Trackball and plug it back in firmly.
+2. Try a different USB port on your computer, and avoid USB hubs if possible.
+3. Try a different USB cable.
+4. Open a different application, such as a web browser, and check whether the pointer moves and the buttons click.
+5. If the pointer moves too fast or too slow, change the Trackball's [sensitivity setting](/trackball/sensitivity).
+
+### Result
+
+<Check>
+  If the issue is resolved, no further action is needed.
+</Check>
+
+<Danger>
+  If the Trackball still doesn't respond, this may indicate a connection or hardware issue. [Reach out for support](/support).
 </Danger>
